@@ -27,7 +27,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            60.7%
+            37.1%
             </text>
 
             <rect x="30" y="95"
@@ -37,7 +37,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="95"
-            width="212.50186716638828"
+            width="129.79344875062898"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
@@ -54,7 +54,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            17.2%
+            36.2%
             </text>
 
             <rect x="30" y="123"
@@ -64,7 +64,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="123"
-            width="60.239993119774766"
+            width="126.57795643927875"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
@@ -81,7 +81,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            16.6%
+            22.1%
             </text>
 
             <rect x="30" y="151"
@@ -91,7 +91,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="151"
-            width="58.05687954626725"
+            width="77.40114790628749"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
@@ -100,7 +100,7 @@ Top Languages
             font-family="Arial, sans-serif"
             font-size="13"
             fill="#ffffff">
-            Python
+            CSS
             </text>
 
             <text x="365" y="169"
@@ -108,7 +108,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            2.4%
+            1.8%
             </text>
 
             <rect x="30" y="179"
@@ -118,7 +118,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="179"
-            width="8.32688312217379"
+            width="6.158108055802843"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
@@ -127,7 +127,7 @@ Top Languages
             font-family="Arial, sans-serif"
             font-size="13"
             fill="#ffffff">
-            TSQL
+            Python
             </text>
 
             <text x="365" y="197"
@@ -135,7 +135,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            2.3%
+            1.5%
             </text>
 
             <rect x="30" y="207"
@@ -145,7 +145,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="207"
-            width="8.158951308827058"
+            width="5.0859547362193185"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
@@ -154,7 +154,7 @@ Top Languages
             font-family="Arial, sans-serif"
             font-size="13"
             fill="#ffffff">
-            Dockerfile
+            TSQL
             </text>
 
             <text x="365" y="225"
@@ -162,7 +162,7 @@ Top Languages
             font-size="12"
             text-anchor="end"
             fill="#a9b1d6">
-            0.8%
+            1.4%
             </text>
 
             <rect x="30" y="235"
@@ -172,7 +172,7 @@ Top Languages
             fill="#303347"/>
 
             <rect x="30" y="235"
-            width="2.71542573656885"
+            width="4.983384111782628"
             height="6"
             rx="3"
             fill="#8B5CF6"/>
